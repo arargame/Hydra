@@ -77,6 +77,16 @@ dikey kesit — Login/JWT akışı dahil.
 | 5.7 | [05-Access-Management-Story/07-permission-enforcement-and-status-codes.md](05-Access-Management-Story/07-permission-enforcement-and-status-codes.md) | 5.5'in 1. katmanının uygulanması: deny-by-default `PermissionAuthorizationFilter`, JWT'nin etkinleştirilmesi, login zincirinin onarımı; ve durum kodu yönetimi — `HydraStatusCatalog`, `/status/{code}` sayfası, satır içi uyarı şeridi |
 | 5.8 | [05-Access-Management-Story/08-completing-the-five-layers.md](05-Access-Management-Story/08-completing-the-five-layers.md) | Beş katmanın tamamlanması: sayfa/buton/kolon bazlı izinler, uçları keşfeden `EndpointPermissionScanner`, köprü ekranları ve GedenLines'tan portlanan Link/Unlink |
 
+## Bölüm 6 — Yeni Bir Hydra Uygulaması (ilk açılış kontrol listesi)
+
+Hydra'yı kullanan yeni bir uygulamanın (WebApi + Blazor) ilk açılışta düştüğü her nokta ve
+kalıcı çözümü; ayrıca bir Hydra entity'sini (ör. `SystemUser`) neden kalıtımla değil bire bir
+ilişkiyle genişlettiğimiz. Kaynak: Blocked Pixel Heroes platformunun ilk açılışı.
+
+| # | Doküman | İçerik |
+|---|---|---|
+| 6.1 | [06-New-App-Checklist/01-new-hydra-app-checklist.md](06-New-App-Checklist/01-new-hydra-app-checklist.md) | DI eksikleri, `Hydra:PlatformId`, Blazor'da `[Authorize]` tuzağı, render mode kalıbı, güvenlik ayarları, `BaseObject<T>` ve kompozisyon |
+
 ---
 
 ## Kaynak repo haritası
